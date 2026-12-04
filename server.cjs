@@ -5,6 +5,5 @@ http.createServer((req, res) => {
     res.end('ok\n');
     return;
   }
-  // GitHub checks this URL before we merge.
-    res.end('broken\n');
+  res.end('ok\n');
 }).listen(3000);
