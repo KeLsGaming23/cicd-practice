@@ -4,6 +4,7 @@ http.createServer((req, res) => {
   if (req.url === '/health') {
     res.end('ok\n');
     return;
-  }
-  res.end('ok\n');
+  }    
+  // GitHub checks this URL before we merge.
+    res.end('broken\n');
 }).listen(3000);
